@@ -1,0 +1,2877 @@
+{
+  "version": "2.11",
+  "children": [
+    {
+      "type": "frame",
+      "id": "GotrG",
+      "x": 0,
+      "y": 0,
+      "name": "Habbit Tracker Landing Page",
+      "width": 1440,
+      "fill": "$bg-canvas",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "xybxs",
+          "name": "Navbar",
+          "width": "fill_container",
+          "height": 72,
+          "fill": "#FFFFFF",
+          "stroke": {
+            "thickness": {
+              "bottom": 1
+            },
+            "fill": "$border-subtle"
+          },
+          "padding": [
+            0,
+            64
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "d8H3h",
+              "name": "Nav Left",
+              "gap": 40,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "l15E6",
+                  "name": "Logo Mark",
+                  "width": 32,
+                  "height": 32,
+                  "fill": {
+                    "type": "gradient",
+                    "gradientType": "linear",
+                    "enabled": true,
+                    "rotation": 180,
+                    "size": {
+                      "height": 1
+                    },
+                    "colors": [
+                      {
+                        "color": "#3360FF",
+                        "position": 0
+                      },
+                      {
+                        "color": "#0A00CC",
+                        "position": 1
+                      }
+                    ]
+                  },
+                  "cornerRadius": 6,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Qvk85",
+                      "name": "logoArrow",
+                      "fill": "#FFFFFF",
+                      "content": "▶",
+                      "fontFamily": "Inter",
+                      "fontSize": 16,
+                      "fontWeight": "700"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "wZnsA",
+                  "name": "Logo Text",
+                  "fill": "$fg-strong",
+                  "content": "Admiral",
+                  "fontFamily": "Plus Jakarta Sans",
+                  "fontSize": 22,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "frame",
+                  "id": "yFTpG",
+                  "name": "Nav Links",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "id": "HiE3Y",
+                      "type": "ref",
+                      "ref": "hk9Pg",
+                      "name": "link1",
+                      "descendants": {
+                        "DzDxG": {
+                          "content": "Platform"
+                        }
+                      }
+                    },
+                    {
+                      "id": "ee2Bf",
+                      "type": "ref",
+                      "ref": "hk9Pg",
+                      "name": "link2",
+                      "descendants": {
+                        "DzDxG": {
+                          "content": "Solutions"
+                        }
+                      }
+                    },
+                    {
+                      "id": "lA5w2",
+                      "type": "ref",
+                      "ref": "hk9Pg",
+                      "name": "link3",
+                      "descendants": {
+                        "DzDxG": {
+                          "content": "Pricing"
+                        }
+                      }
+                    },
+                    {
+                      "id": "fgxQk",
+                      "type": "ref",
+                      "ref": "hk9Pg",
+                      "name": "link4",
+                      "descendants": {
+                        "DzDxG": {
+                          "content": "Resources"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "D6hB0l",
+              "name": "Nav Right",
+              "gap": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "id": "nwb3m",
+                  "type": "ref",
+                  "ref": "hk9Pg",
+                  "name": "signIn",
+                  "descendants": {
+                    "DzDxG": {
+                      "content": "Sign in"
+                    }
+                  }
+                },
+                {
+                  "id": "VSJXr",
+                  "type": "ref",
+                  "ref": "aPrj2",
+                  "name": "navCta",
+                  "descendants": {
+                    "wXHYL": {
+                      "content": "Start free trial"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "aRy7M",
+          "name": "Hero Section",
+          "width": "fill_container",
+          "height": 720,
+          "fill": "$bg-canvas",
+          "gap": 64,
+          "padding": [
+            80,
+            64
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "beUOf",
+              "name": "Hero Content",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 32,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "lgbHu",
+                  "name": "tagline",
+                  "fill": "$primary-50",
+                  "cornerRadius": 9999,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "$primary-100"
+                  },
+                  "padding": [
+                    6,
+                    16
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Ps9IG",
+                      "name": "taglineIcon",
+                      "fill": "$admiral-blue",
+                      "content": "✦",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "CM2Ao",
+                      "name": "taglineText",
+                      "fill": "$admiral-blue",
+                      "content": "DAILY HABIT TRACKER",
+                      "fontFamily": "Plus Jakarta Sans",
+                      "fontSize": 12,
+                      "fontWeight": "700",
+                      "letterSpacing": 0.1
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "sMLyt",
+                  "name": "Hero Heading",
+                  "fill": "$fg-strong",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Build better habits.\nTransform your life.",
+                  "lineHeight": 1.1,
+                  "fontFamily": "Plus Jakarta Sans",
+                  "fontSize": 56,
+                  "fontWeight": "700",
+                  "letterSpacing": -0.02
+                },
+                {
+                  "type": "text",
+                  "id": "f6bpA",
+                  "name": "Hero Description",
+                  "fill": "$fg-muted",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Admiral helps you build lasting routines, track your progress, and stay motivated every single day. The easiest way to become the best version of yourself.",
+                  "lineHeight": 1.6,
+                  "fontFamily": "IBM Plex Sans",
+                  "fontSize": 20,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "NGu8j",
+                  "name": "Hero Buttons",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "id": "S4D29e",
+                      "type": "ref",
+                      "ref": "aPrj2",
+                      "padding": [
+                        16,
+                        32
+                      ],
+                      "name": "heroBtn1",
+                      "descendants": {
+                        "wXHYL": {
+                          "content": "Start free trial",
+                          "fontSize": 18
+                        }
+                      }
+                    },
+                    {
+                      "id": "pUOzu",
+                      "type": "ref",
+                      "ref": "B0tdzx",
+                      "padding": [
+                        16,
+                        32
+                      ],
+                      "name": "heroBtn2",
+                      "descendants": {
+                        "DMmXQ": {
+                          "content": "Watch demo",
+                          "fontSize": 18
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "z6UIsc",
+                  "name": "Hero Stats",
+                  "gap": 40,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "NJNjt",
+                      "name": "stat1",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "lfiT3",
+                          "name": "stat1num",
+                          "fill": "$admiral-blue",
+                          "content": "100%",
+                          "fontFamily": "Plus Jakarta Sans",
+                          "fontSize": 32,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "gskdt",
+                          "name": "stat1label",
+                          "fill": "$fg-muted",
+                          "content": "Habit completion",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "RveHU",
+                      "name": "stat2",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "SqYuT",
+                          "name": "stat2num",
+                          "fill": "$admiral-blue",
+                          "content": "10M+",
+                          "fontFamily": "Plus Jakarta Sans",
+                          "fontSize": 32,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "mZh52",
+                          "name": "stat2label",
+                          "fill": "$fg-muted",
+                          "content": "Habits tracked",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "oh6DJ",
+                      "name": "stat3",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Cloqx",
+                          "name": "stat3num",
+                          "fill": "$admiral-blue",
+                          "content": "50K+",
+                          "fontFamily": "Plus Jakarta Sans",
+                          "fontSize": 32,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "o1ygm9",
+                          "name": "stat3label",
+                          "fill": "$fg-muted",
+                          "content": "Active users",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "dzJzl",
+              "name": "Hero Image",
+              "clip": true,
+              "width": "fill_container",
+              "height": "fill_container",
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "./images/generated-1778205519897.png",
+                "mode": "fill"
+              },
+              "cornerRadius": 20,
+              "layout": "none"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "ubp59",
+          "name": "Logo Cloud",
+          "width": "fill_container",
+          "fill": "$neutral-100",
+          "layout": "vertical",
+          "gap": 32,
+          "padding": [
+            48,
+            64
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "h8ddT",
+              "name": "logoTitle",
+              "fill": "$neutral-500",
+              "content": "Trusted by 50,000+ people building better routines",
+              "textAlign": "center",
+              "fontFamily": "IBM Plex Sans",
+              "fontSize": 14,
+              "fontWeight": "500",
+              "letterSpacing": 0.05
+            },
+            {
+              "type": "frame",
+              "id": "F6N2k",
+              "name": "Logo Row",
+              "width": "fill_container",
+              "padding": [
+                0,
+                80
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "Ir7Tc",
+                  "name": "l1",
+                  "fill": "$neutral-300",
+                  "content": "Apple",
+                  "fontFamily": "Plus Jakarta Sans",
+                  "fontSize": 22,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "ntAR4",
+                  "name": "l2",
+                  "fill": "$neutral-300",
+                  "content": "Google",
+                  "fontFamily": "Plus Jakarta Sans",
+                  "fontSize": 22,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "oHuxA",
+                  "name": "l3",
+                  "fill": "$neutral-300",
+                  "content": "Forbes",
+                  "fontFamily": "Plus Jakarta Sans",
+                  "fontSize": 22,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "mNDbV",
+                  "name": "l4",
+                  "fill": "$neutral-300",
+                  "content": "Wired",
+                  "fontFamily": "Plus Jakarta Sans",
+                  "fontSize": 22,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "BYbcM",
+                  "name": "l5",
+                  "fill": "$neutral-300",
+                  "content": "TechCrunch",
+                  "fontFamily": "Plus Jakarta Sans",
+                  "fontSize": 22,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "VWySd",
+                  "name": "l6",
+                  "fill": "$neutral-300",
+                  "content": "ProductHunt",
+                  "fontFamily": "Plus Jakarta Sans",
+                  "fontSize": 22,
+                  "fontWeight": "700"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "dp6EB",
+          "name": "Features Section",
+          "width": "fill_container",
+          "fill": "$bg-canvas",
+          "layout": "vertical",
+          "gap": 64,
+          "padding": [
+            96,
+            64
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "eGE4r",
+              "name": "featHeader",
+              "width": 700,
+              "layout": "vertical",
+              "gap": 16,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "CkadZ",
+                  "name": "featTag",
+                  "fill": "$admiral-blue",
+                  "content": "FEATURES",
+                  "fontFamily": "Plus Jakarta Sans",
+                  "fontSize": 14,
+                  "fontWeight": "700",
+                  "letterSpacing": 0.15
+                },
+                {
+                  "type": "text",
+                  "id": "qB2mk",
+                  "name": "featTitle",
+                  "fill": "$fg-strong",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Everything you need to stick to your routines",
+                  "lineHeight": 1.2,
+                  "textAlign": "center",
+                  "fontFamily": "Plus Jakarta Sans",
+                  "fontSize": 40,
+                  "fontWeight": "700",
+                  "letterSpacing": -0.02
+                },
+                {
+                  "type": "text",
+                  "id": "EP0WK",
+                  "name": "featDesc",
+                  "fill": "$fg-muted",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "From smart daily reminders to deep analytics, Admiral gives you the tools to build habits that actually last and track your personal growth.",
+                  "lineHeight": 1.6,
+                  "textAlign": "center",
+                  "fontFamily": "IBM Plex Sans",
+                  "fontSize": 18,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "kLFjf",
+              "name": "Feature Grid",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "c9ILg",
+                  "name": "col1",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 24,
+                  "children": [
+                    {
+                      "id": "Mfqbs",
+                      "type": "ref",
+                      "ref": "A4wkp",
+                      "width": "fill_container",
+                      "name": "f1",
+                      "descendants": {
+                        "rWrNG": {
+                          "iconFontName": "notifications_active"
+                        },
+                        "Z2ycU": {
+                          "content": "Smart Reminders"
+                        },
+                        "Tm983": {
+                          "content": "Set location and time-based reminders that nudge you exactly when you need them."
+                        }
+                      }
+                    },
+                    {
+                      "id": "Zj8wV",
+                      "type": "ref",
+                      "ref": "A4wkp",
+                      "width": "fill_container",
+                      "name": "f4",
+                      "descendants": {
+                        "rWrNG": {
+                          "iconFontName": "edit_note"
+                        },
+                        "Z2ycU": {
+                          "content": "Journaling"
+                        },
+                        "Tm983": {
+                          "content": "Add notes to your habit check-ins. Reflect on your mood and identify what's holding you back."
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "teAFa",
+                  "name": "col2",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 24,
+                  "children": [
+                    {
+                      "id": "PwxYw",
+                      "type": "ref",
+                      "ref": "A4wkp",
+                      "width": "fill_container",
+                      "name": "f2",
+                      "descendants": {
+                        "rWrNG": {
+                          "iconFontName": "analytics"
+                        },
+                        "Z2ycU": {
+                          "content": "Deep Analytics"
+                        },
+                        "Tm983": {
+                          "content": "Track your streaks, completion rates, and historical progress with beautiful charts."
+                        }
+                      }
+                    },
+                    {
+                      "id": "IQR7m",
+                      "type": "ref",
+                      "ref": "A4wkp",
+                      "width": "fill_container",
+                      "name": "f5",
+                      "descendants": {
+                        "rWrNG": {
+                          "iconFontName": "star"
+                        },
+                        "Z2ycU": {
+                          "content": "Gamification"
+                        },
+                        "Tm983": {
+                          "content": "Unlock achievements, maintain long streaks, and stay motivated with positive reinforcement."
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ozvtY",
+                  "name": "col3",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 24,
+                  "children": [
+                    {
+                      "id": "Kpvz7",
+                      "type": "ref",
+                      "ref": "A4wkp",
+                      "width": "fill_container",
+                      "name": "f3",
+                      "descendants": {
+                        "rWrNG": {
+                          "iconFontName": "calendar_month"
+                        },
+                        "Z2ycU": {
+                          "content": "Flexible Scheduling"
+                        },
+                        "Tm983": {
+                          "content": "Daily, weekly, or specific days. Build routines that fit perfectly into your life."
+                        }
+                      }
+                    },
+                    {
+                      "id": "ICFAp",
+                      "type": "ref",
+                      "ref": "A4wkp",
+                      "width": "fill_container",
+                      "name": "f6",
+                      "descendants": {
+                        "rWrNG": {
+                          "iconFontName": "widgets"
+                        },
+                        "Z2ycU": {
+                          "content": "Widget Support"
+                        },
+                        "Tm983": {
+                          "content": "Check off your habits directly from your home screen without even opening the app."
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "RnHRX",
+          "name": "div1",
+          "width": "fill_container",
+          "height": 120,
+          "fill": {
+            "type": "gradient",
+            "gradientType": "linear",
+            "enabled": true,
+            "rotation": 180,
+            "size": {
+              "height": 1
+            },
+            "colors": [
+              {
+                "color": "$bg-canvas",
+                "position": 0.5
+              },
+              {
+                "color": "$admiral-navy",
+                "position": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "frame",
+          "id": "w8F6xF",
+          "name": "Stats Section",
+          "width": "fill_container",
+          "fill": {
+            "type": "gradient",
+            "gradientType": "linear",
+            "enabled": true,
+            "rotation": 180,
+            "size": {
+              "height": 1
+            },
+            "colors": [
+              {
+                "color": "$admiral-navy",
+                "position": 0
+              },
+              {
+                "color": "#002772",
+                "position": 0.5
+              },
+              {
+                "color": "$admiral-navy",
+                "position": 1
+              },
+              {
+                "color": "$admiral-navy-black",
+                "position": 0.2
+              }
+            ]
+          },
+          "layout": "vertical",
+          "gap": 48,
+          "padding": [
+            0,
+            64,
+            80,
+            64
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "IsQiz",
+              "name": "statsHeader",
+              "width": 600,
+              "layout": "vertical",
+              "gap": 16,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "PDPCe",
+                  "name": "statsTag",
+                  "fill": "#8AB3F0",
+                  "content": "REAL IMPACT",
+                  "fontFamily": "Plus Jakarta Sans",
+                  "fontSize": 14,
+                  "fontWeight": "700",
+                  "letterSpacing": 0.15
+                },
+                {
+                  "type": "text",
+                  "id": "mZDt9",
+                  "name": "statsTitle",
+                  "fill": "$fg-on-dark",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "The power of compounding habits",
+                  "lineHeight": 1.2,
+                  "textAlign": "center",
+                  "fontFamily": "Plus Jakarta Sans",
+                  "fontSize": 40,
+                  "fontWeight": "700",
+                  "letterSpacing": -0.02
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "m8MP6S",
+              "name": "statsGrid",
+              "width": "fill_container",
+              "gap": 32,
+              "padding": [
+                0,
+                80
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "efyf8",
+                  "name": "s1",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "dT6qL",
+                      "name": "s1n",
+                      "fill": "#FFFFFF",
+                      "content": "85%",
+                      "fontFamily": "IBM Plex Mono",
+                      "fontSize": 56,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "kZMoO",
+                      "name": "s1l",
+                      "fill": "#F1F2F4",
+                      "content": "Higher completion rate",
+                      "fontFamily": "IBM Plex Sans",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "C4n1Ot",
+                  "name": "s2",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "pTftt",
+                      "name": "s2n",
+                      "fill": "#FFFFFF",
+                      "content": "66",
+                      "fontFamily": "IBM Plex Mono",
+                      "fontSize": 56,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "EUDtn",
+                      "name": "s2l",
+                      "fill": "#F1F2F4",
+                      "content": "Days to form a habit",
+                      "fontFamily": "IBM Plex Sans",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "BLFuD",
+                  "name": "s3",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "M0o9h",
+                      "name": "s3n",
+                      "fill": "#FFFFFF",
+                      "content": "3x",
+                      "fontFamily": "IBM Plex Mono",
+                      "fontSize": 56,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "iVgG2",
+                      "name": "s3l",
+                      "fill": "#F1F2F4",
+                      "content": "More likely to succeed",
+                      "fontFamily": "IBM Plex Sans",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "URvFs",
+                  "name": "s4",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "kJCoU",
+                      "name": "s4n",
+                      "fill": "#FFFFFF",
+                      "content": "5m",
+                      "fontFamily": "IBM Plex Mono",
+                      "fontSize": 56,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "gLAWG",
+                      "name": "s4l",
+                      "fill": "#F1F2F4",
+                      "content": "Daily time investment",
+                      "fontFamily": "IBM Plex Sans",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Po0sW",
+          "name": "div2",
+          "width": "fill_container",
+          "height": 120,
+          "fill": {
+            "type": "gradient",
+            "gradientType": "linear",
+            "enabled": true,
+            "rotation": 180,
+            "size": {
+              "height": 1
+            },
+            "colors": [
+              {
+                "color": "$admiral-navy",
+                "position": 0
+              },
+              {
+                "color": "#FFFFFF",
+                "position": 0.5
+              }
+            ]
+          }
+        },
+        {
+          "type": "frame",
+          "id": "V5pnS",
+          "name": "How It Works",
+          "width": "fill_container",
+          "fill": "$bg-canvas",
+          "layout": "vertical",
+          "gap": 64,
+          "padding": [
+            96,
+            64
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "BGrLP",
+              "name": "howHeader",
+              "width": 600,
+              "layout": "vertical",
+              "gap": 16,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "rs0iR",
+                  "name": "howTag",
+                  "fill": "$admiral-blue",
+                  "content": "SIMPLE PROCESS",
+                  "fontFamily": "Plus Jakarta Sans",
+                  "fontSize": 14,
+                  "fontWeight": "700",
+                  "letterSpacing": 0.15
+                },
+                {
+                  "type": "text",
+                  "id": "hu7T6",
+                  "name": "howTitle",
+                  "fill": "$fg-strong",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Start building better habits today",
+                  "lineHeight": 1.2,
+                  "textAlign": "center",
+                  "fontFamily": "Plus Jakarta Sans",
+                  "fontSize": 40,
+                  "fontWeight": "700",
+                  "letterSpacing": -0.02
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "eIt7T",
+              "name": "stepsRow",
+              "width": "fill_container",
+              "gap": 48,
+              "padding": [
+                0,
+                40
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Sccou",
+                  "name": "step1",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 20,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "ZM906",
+                      "name": "step1num",
+                      "width": 56,
+                      "height": 56,
+                      "fill": {
+                        "type": "gradient",
+                        "gradientType": "linear",
+                        "enabled": true,
+                        "rotation": 180,
+                        "size": {
+                          "height": 1
+                        },
+                        "colors": [
+                          {
+                            "color": "#3360FF",
+                            "position": 0
+                          },
+                          {
+                            "color": "#0A00CC",
+                            "position": 1
+                          }
+                        ]
+                      },
+                      "cornerRadius": 28,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "NKmCt",
+                          "name": "step1numTxt",
+                          "fill": "#FFFFFF",
+                          "content": "1",
+                          "fontFamily": "Plus Jakarta Sans",
+                          "fontSize": 24,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "MvloS",
+                      "name": "step1title",
+                      "fill": "$fg-strong",
+                      "content": "Define your routines",
+                      "textAlign": "center",
+                      "fontFamily": "Plus Jakarta Sans",
+                      "fontSize": 22,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "eaQ3E",
+                      "name": "step1desc",
+                      "fill": "$fg-muted",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Start small. Pick 1-3 habits you want to build and set your target frequency.",
+                      "lineHeight": 1.55,
+                      "textAlign": "center",
+                      "fontFamily": "IBM Plex Sans",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "R3rUV",
+                  "name": "step2",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 20,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "xoZQT",
+                      "name": "step2num",
+                      "width": 56,
+                      "height": 56,
+                      "fill": {
+                        "type": "gradient",
+                        "gradientType": "linear",
+                        "enabled": true,
+                        "rotation": 180,
+                        "size": {
+                          "height": 1
+                        },
+                        "colors": [
+                          {
+                            "color": "#3360FF",
+                            "position": 0
+                          },
+                          {
+                            "color": "#0A00CC",
+                            "position": 1
+                          }
+                        ]
+                      },
+                      "cornerRadius": 28,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Uuag3",
+                          "name": "step2numTxt",
+                          "fill": "#FFFFFF",
+                          "content": "2",
+                          "fontFamily": "Plus Jakarta Sans",
+                          "fontSize": 24,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "r30Ybt",
+                      "name": "step2title",
+                      "fill": "$fg-strong",
+                      "content": "Stay consistent",
+                      "textAlign": "center",
+                      "fontFamily": "Plus Jakarta Sans",
+                      "fontSize": 22,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "g6ABNF",
+                      "name": "step2desc",
+                      "fill": "$fg-muted",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Use our smart reminders and home screen widgets to never miss a day.",
+                      "lineHeight": 1.55,
+                      "textAlign": "center",
+                      "fontFamily": "IBM Plex Sans",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "pbPoP",
+                  "name": "step3",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 20,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "XaP3U",
+                      "name": "step3num",
+                      "width": 56,
+                      "height": 56,
+                      "fill": {
+                        "type": "gradient",
+                        "gradientType": "linear",
+                        "enabled": true,
+                        "rotation": 180,
+                        "size": {
+                          "height": 1
+                        },
+                        "colors": [
+                          {
+                            "color": "#3360FF",
+                            "position": 0
+                          },
+                          {
+                            "color": "#0A00CC",
+                            "position": 1
+                          }
+                        ]
+                      },
+                      "cornerRadius": 28,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "s1tOx",
+                          "name": "step3numTxt",
+                          "fill": "#FFFFFF",
+                          "content": "3",
+                          "fontFamily": "Plus Jakarta Sans",
+                          "fontSize": 24,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "QsFmv",
+                      "name": "step3title",
+                      "fill": "$fg-strong",
+                      "content": "Track and reflect",
+                      "textAlign": "center",
+                      "fontFamily": "Plus Jakarta Sans",
+                      "fontSize": 22,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "pXTRW",
+                      "name": "step3desc",
+                      "fill": "$fg-muted",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Watch your streaks grow and use our analytics to understand your patterns.",
+                      "lineHeight": 1.55,
+                      "textAlign": "center",
+                      "fontFamily": "IBM Plex Sans",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "G8BIr",
+          "name": "Testimonial Section",
+          "width": "fill_container",
+          "fill": "$neutral-100",
+          "layout": "vertical",
+          "gap": 32,
+          "padding": [
+            96,
+            160
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "GxMO3",
+              "name": "quoteIcon",
+              "fill": "$admiral-blue",
+              "content": "“",
+              "lineHeight": 0.6,
+              "fontFamily": "Plus Jakarta Sans",
+              "fontSize": 80,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "bPkxz",
+              "name": "quoteText",
+              "fill": "$fg-strong",
+              "textGrowth": "fixed-width",
+              "width": 900,
+              "content": "Admiral transformed my mornings. I've finally managed to stick to my meditation and workout routine for over 6 months. It's the simplest yet most powerful tracker I've used.",
+              "lineHeight": 1.6,
+              "textAlign": "center",
+              "fontFamily": "IBM Plex Sans",
+              "fontSize": 24,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "GnDLL",
+              "name": "quotePerson",
+              "gap": 16,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "dMgzp",
+                  "name": "quoteAvatar",
+                  "metadata": {
+                    "type": "unsplash",
+                    "username": "wolfart32",
+                    "link": "https://unsplash.com/@wolfart32",
+                    "author": "Rodrigo Rodrigues | WOLF Λ R T"
+                  },
+                  "width": 48,
+                  "height": 48,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "https://images.unsplash.com/photo-1763259405177-0121bf79da0d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzgxMzMyNzN8&ixlib=rb-4.1.0&q=80&w=1080",
+                    "mode": "fill"
+                  },
+                  "cornerRadius": 24
+                },
+                {
+                  "type": "frame",
+                  "id": "KWD1q",
+                  "name": "quoteInfo",
+                  "layout": "vertical",
+                  "gap": 2,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "QT8DZ",
+                      "name": "quoteName",
+                      "fill": "$fg-strong",
+                      "content": "Alex Rivera",
+                      "fontFamily": "Plus Jakarta Sans",
+                      "fontSize": 16,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "GKi8r",
+                      "name": "quoteRole",
+                      "fill": "$fg-muted",
+                      "content": "Product Designer",
+                      "fontFamily": "IBM Plex Sans",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "fFOoE",
+          "name": "Pricing Section",
+          "width": "fill_container",
+          "fill": "$bg-canvas",
+          "layout": "vertical",
+          "gap": 64,
+          "padding": [
+            96,
+            64
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "EBhZp",
+              "name": "pricingHeader",
+              "width": 600,
+              "layout": "vertical",
+              "gap": 16,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "mRbym",
+                  "name": "pricingTag",
+                  "fill": "$admiral-blue",
+                  "content": "SIMPLE PRICING",
+                  "fontFamily": "Plus Jakarta Sans",
+                  "fontSize": 14,
+                  "fontWeight": "700",
+                  "letterSpacing": 0.15
+                },
+                {
+                  "type": "text",
+                  "id": "V7331",
+                  "name": "pricingTitle",
+                  "fill": "$fg-strong",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Invest in your personal growth",
+                  "lineHeight": 1.2,
+                  "textAlign": "center",
+                  "fontFamily": "Plus Jakarta Sans",
+                  "fontSize": 40,
+                  "fontWeight": "700",
+                  "letterSpacing": -0.02
+                },
+                {
+                  "type": "text",
+                  "id": "qzLOu",
+                  "name": "pricingDesc",
+                  "fill": "$fg-muted",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "One simple subscription. No hidden fees.",
+                  "lineHeight": 1.5,
+                  "textAlign": "center",
+                  "fontFamily": "IBM Plex Sans",
+                  "fontSize": 18,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "b4lOf8",
+              "name": "pricingCards",
+              "width": "fill_container",
+              "gap": 24,
+              "padding": [
+                0,
+                40
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "cwO03",
+                  "name": "Starter Plan",
+                  "width": 394.6666666666667,
+                  "height": "fill_container",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 12,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "$border-default"
+                  },
+                  "layout": "vertical",
+                  "gap": 24,
+                  "padding": 32,
+                  "justifyContent": "space_between",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "LMteb",
+                      "name": "pc1header",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "nx1FX",
+                          "name": "pc1name",
+                          "fill": "$fg-strong",
+                          "content": "Basic",
+                          "fontFamily": "Plus Jakarta Sans",
+                          "fontSize": 20,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Wx2l5",
+                          "name": "pc1desc",
+                          "fill": "$fg-muted",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Start building better habits today.",
+                          "lineHeight": 1.5,
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "S0UIQT",
+                      "name": "pc1price",
+                      "gap": 4,
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "C0G6N",
+                          "name": "pc1amount",
+                          "fill": "$fg-strong",
+                          "content": "$0",
+                          "lineHeight": 1,
+                          "fontFamily": "Plus Jakarta Sans",
+                          "fontSize": 48,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "CxOH9",
+                          "name": "pc1period",
+                          "fill": "$fg-muted",
+                          "content": "/forever",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 16,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "mkMh3",
+                      "name": "pc1divider",
+                      "fill": "$neutral-200",
+                      "width": "fill_container",
+                      "height": 1
+                    },
+                    {
+                      "type": "frame",
+                      "id": "qA0LD",
+                      "name": "pc1features",
+                      "layout": "vertical",
+                      "gap": 12,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "JSPmc",
+                          "name": "pc1f1",
+                          "fill": "$fg-default",
+                          "content": "✓  3 habits",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 15,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "R2z9x",
+                          "name": "pc1f2",
+                          "fill": "$fg-default",
+                          "content": "✓  Basic reminders",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 15,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "WWk4W",
+                          "name": "pc1f3",
+                          "fill": "$fg-default",
+                          "content": "✓  7-day history",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 15,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "NxB1Z",
+                          "name": "pc1f4",
+                          "fill": "$fg-default",
+                          "content": "✓  Standard support",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 15,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "H7WCg",
+                      "type": "ref",
+                      "ref": "B0tdzx",
+                      "width": "fill_container",
+                      "name": "pc1btn",
+                      "descendants": {
+                        "DMmXQ": {
+                          "content": "Get started"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "PYbHY",
+                  "name": "Growth Plan",
+                  "width": "fill_container",
+                  "fill": "$admiral-navy-black",
+                  "cornerRadius": 12,
+                  "effect": {
+                    "type": "shadow",
+                    "shadowType": "outer",
+                    "color": "#00000026",
+                    "offset": {
+                      "x": 0,
+                      "y": 20
+                    },
+                    "blur": 24
+                  },
+                  "layout": "vertical",
+                  "gap": 24,
+                  "padding": 32,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "P5SZzE",
+                      "name": "pc2badge",
+                      "fill": "#3360ff33",
+                      "cornerRadius": 9999,
+                      "padding": [
+                        4,
+                        12
+                      ],
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "pBiq0",
+                          "name": "pc2badgeTxt",
+                          "fill": "#8AB3F0",
+                          "content": "Most popular",
+                          "fontFamily": "Plus Jakarta Sans",
+                          "fontSize": 12,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "OO6zi",
+                      "name": "pc2header",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "l87h1",
+                          "name": "pc2name",
+                          "fill": "#FFFFFF",
+                          "content": "Pro",
+                          "fontFamily": "Plus Jakarta Sans",
+                          "fontSize": 20,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "M6ZMr",
+                          "name": "pc2desc",
+                          "fill": "$fg-on-dark-muted",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Unlock the full potential of your routines.",
+                          "lineHeight": 1.5,
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "mog3v",
+                      "name": "pc2price",
+                      "gap": 4,
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "MusMP",
+                          "name": "pc2amount",
+                          "fill": "#FFFFFF",
+                          "content": "$4.99",
+                          "lineHeight": 1,
+                          "fontFamily": "Plus Jakarta Sans",
+                          "fontSize": 48,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "wKaMW",
+                          "name": "pc2period",
+                          "fill": "$fg-on-dark-muted",
+                          "content": "/month",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 16,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "g36xu",
+                      "name": "pc2divider",
+                      "fill": "#ffffff26",
+                      "width": "fill_container",
+                      "height": 1
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ZEZmN",
+                      "name": "pc2features",
+                      "layout": "vertical",
+                      "gap": 12,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "YHV8B",
+                          "name": "pc2f1",
+                          "fill": "$fg-on-dark-muted",
+                          "content": "✓  Unlimited habits",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 15,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "XBWuB",
+                          "name": "pc2f2",
+                          "fill": "$fg-on-dark-muted",
+                          "content": "✓  Custom scheduling",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 15,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "vfGp3",
+                          "name": "pc2f3",
+                          "fill": "$fg-on-dark-muted",
+                          "content": "✓  Advanced analytics",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 15,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "HpSGK",
+                          "name": "pc2f4",
+                          "fill": "$fg-on-dark-muted",
+                          "content": "✓  Home screen widgets",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 15,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "muUJW",
+                          "name": "pc2f5",
+                          "fill": "$fg-on-dark-muted",
+                          "content": "✓  Journaling & notes",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 15,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "fPnMQ",
+                      "type": "ref",
+                      "ref": "aPrj2",
+                      "width": "fill_container",
+                      "name": "pc2btn",
+                      "descendants": {
+                        "wXHYL": {
+                          "content": "Start free trial"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "i1GxFx",
+                  "name": "Enterprise Plan",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 12,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "$border-default"
+                  },
+                  "layout": "vertical",
+                  "gap": 24,
+                  "padding": 32,
+                  "justifyContent": "space_between",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "p2Auv5",
+                      "name": "pc3header",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "iAMCS",
+                          "name": "pc3name",
+                          "fill": "$fg-strong",
+                          "content": "Lifetime",
+                          "fontFamily": "Plus Jakarta Sans",
+                          "fontSize": 20,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "MZuyv",
+                          "name": "pc3desc",
+                          "fill": "$fg-muted",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Pay once, own it forever. Best value.",
+                          "lineHeight": 1.5,
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "QPQ9H",
+                      "name": "pc3price",
+                      "gap": 4,
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "SO1JD",
+                          "name": "pc3amount",
+                          "fill": "$fg-strong",
+                          "content": "$199",
+                          "lineHeight": 1,
+                          "fontFamily": "Plus Jakarta Sans",
+                          "fontSize": 48,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "JqQmy",
+                      "name": "pc3divider",
+                      "fill": "$neutral-200",
+                      "width": "fill_container",
+                      "height": 1
+                    },
+                    {
+                      "type": "frame",
+                      "id": "i7oYT",
+                      "name": "pc3features",
+                      "layout": "vertical",
+                      "gap": 12,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Ruxna",
+                          "name": "pc3f1",
+                          "fill": "$fg-default",
+                          "content": "✓  All Pro features",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 15,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "xYd1Y",
+                          "name": "pc3f2",
+                          "fill": "$fg-default",
+                          "content": "✓  Lifetime access",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 15,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "VtwKe",
+                          "name": "pc3f3",
+                          "fill": "$fg-default",
+                          "content": "✓  Future updates",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 15,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "AryPs",
+                          "name": "pc3f4",
+                          "fill": "$fg-default",
+                          "content": "✓  Priority support",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 15,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "iBIGW",
+                          "name": "pc3f5",
+                          "fill": "$fg-default",
+                          "content": "✓  Early access to new tools",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 15,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "jeh7s",
+                      "type": "ref",
+                      "ref": "B0tdzx",
+                      "width": "fill_container",
+                      "name": "pc3btn",
+                      "descendants": {
+                        "DMmXQ": {
+                          "content": "Contact sales"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "aCNfS",
+          "name": "div3",
+          "width": "fill_container",
+          "height": 120,
+          "fill": {
+            "type": "gradient",
+            "gradientType": "linear",
+            "enabled": true,
+            "rotation": 180,
+            "size": {
+              "height": 1
+            },
+            "colors": [
+              {
+                "color": "#FFFFFF",
+                "position": 0.5
+              },
+              {
+                "color": "$admiral-navy",
+                "position": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "frame",
+          "id": "Wdpmg",
+          "name": "CTA Section",
+          "width": "fill_container",
+          "fill": {
+            "type": "gradient",
+            "gradientType": "linear",
+            "enabled": true,
+            "rotation": 180,
+            "size": {
+              "height": 1
+            },
+            "colors": [
+              {
+                "color": "$admiral-navy",
+                "position": 0
+              },
+              {
+                "color": "$primary-900",
+                "position": 0.5
+              },
+              {
+                "color": "$admiral-navy-black",
+                "position": 1
+              }
+            ]
+          },
+          "layout": "vertical",
+          "gap": 32,
+          "padding": [
+            96,
+            64
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "MJLdu",
+              "name": "ctaTitle",
+              "fill": "#FFFFFF",
+              "textGrowth": "fixed-width",
+              "width": 700,
+              "content": "Ready to build a better you?",
+              "lineHeight": 1.15,
+              "textAlign": "center",
+              "fontFamily": "Plus Jakarta Sans",
+              "fontSize": 48,
+              "fontWeight": "700",
+              "letterSpacing": -0.02
+            },
+            {
+              "type": "text",
+              "id": "aKhsl",
+              "name": "ctaDesc",
+              "fill": "$fg-on-dark-muted",
+              "textGrowth": "fixed-width",
+              "width": 650,
+              "content": "Join 50,000+ people using Admiral to build lasting habits. Start your 14-day free trial today.",
+              "lineHeight": 1.6,
+              "textAlign": "center",
+              "fontFamily": "IBM Plex Sans",
+              "fontSize": 20,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "CmWWp",
+              "name": "ctaBtns",
+              "gap": 16,
+              "children": [
+                {
+                  "id": "lOXND",
+                  "type": "ref",
+                  "ref": "aPrj2",
+                  "padding": [
+                    16,
+                    32
+                  ],
+                  "name": "ctaBtn1",
+                  "descendants": {
+                    "wXHYL": {
+                      "content": "Start free trial",
+                      "fontSize": 18
+                    }
+                  }
+                },
+                {
+                  "type": "frame",
+                  "id": "C5ypM",
+                  "name": "ctaBtn2",
+                  "fill": "#ffffff1a",
+                  "cornerRadius": 10,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "#ffffff40"
+                  },
+                  "padding": [
+                    16,
+                    32
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "f7NyTL",
+                      "name": "ctaBtn2Label",
+                      "fill": "#FFFFFF",
+                      "content": "View features",
+                      "fontFamily": "IBM Plex Sans",
+                      "fontSize": 18,
+                      "fontWeight": "500"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "hMmFG",
+          "name": "Footer",
+          "width": "fill_container",
+          "fill": "$admiral-navy-black",
+          "layout": "vertical",
+          "gap": 48,
+          "padding": [
+            64,
+            64,
+            48,
+            64
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "RgJoc",
+              "name": "footerTop",
+              "width": "fill_container",
+              "gap": 48,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "vQ9c7",
+                  "name": "footerBrand",
+                  "width": 320,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "zrVVg",
+                      "name": "footerLogoRow",
+                      "gap": 10,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "AYcCx",
+                          "name": "footerMark",
+                          "width": 28,
+                          "height": 28,
+                          "fill": {
+                            "type": "gradient",
+                            "gradientType": "linear",
+                            "enabled": true,
+                            "rotation": 180,
+                            "size": {
+                              "height": 1
+                            },
+                            "colors": [
+                              {
+                                "color": "#3360FF",
+                                "position": 0
+                              },
+                              {
+                                "color": "#0A00CC",
+                                "position": 1
+                              }
+                            ]
+                          },
+                          "cornerRadius": 6
+                        },
+                        {
+                          "type": "text",
+                          "id": "UHzCD",
+                          "name": "footerLogoTxt",
+                          "fill": "#FFFFFF",
+                          "content": "Admiral",
+                          "fontFamily": "Plus Jakarta Sans",
+                          "fontSize": 20,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "X0Wec",
+                      "name": "footerTagline",
+                      "fill": "$bg-subtle",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "The marketing intelligence platform that unifies your campaigns, analytics, and customer data.",
+                      "lineHeight": 1.6,
+                      "fontFamily": "IBM Plex Sans",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "g0rol1",
+                  "name": "footerColsWrap",
+                  "width": "fill_container",
+                  "gap": 32,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "xGNUY",
+                      "name": "col1",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 16,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "hiQhJ",
+                          "name": "col1title",
+                          "fill": "#FFFFFF",
+                          "content": "Product",
+                          "fontFamily": "Plus Jakarta Sans",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "NUUjp",
+                          "name": "col1l1",
+                          "fill": "$bg-subtle",
+                          "content": "Platform",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "srmbY",
+                          "name": "col1l2",
+                          "fill": "$bg-subtle",
+                          "content": "Integrations",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "ytsnf",
+                          "name": "col1l3",
+                          "fill": "$bg-subtle",
+                          "content": "Analytics",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "t0vW2U",
+                          "name": "col1l4",
+                          "fill": "$bg-subtle",
+                          "content": "Automation",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "xSvMD",
+                          "name": "col1l5",
+                          "fill": "$bg-subtle",
+                          "content": "AI features",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "kmOlO",
+                      "name": "col2",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 16,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "zHzPb",
+                          "name": "col2title",
+                          "fill": "#FFFFFF",
+                          "content": "Resources",
+                          "fontFamily": "Plus Jakarta Sans",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "lvF9B",
+                          "name": "col2l1",
+                          "fill": "$bg-subtle",
+                          "content": "Documentation",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "osv1G",
+                          "name": "col2l2",
+                          "fill": "$bg-subtle",
+                          "content": "Blog",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "CKeSb",
+                          "name": "col2l3",
+                          "fill": "$bg-subtle",
+                          "content": "Case studies",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "c0YAp4",
+                          "name": "col2l4",
+                          "fill": "$bg-subtle",
+                          "content": "Webinars",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "T2H14i",
+                          "name": "col2l5",
+                          "fill": "$bg-subtle",
+                          "content": "API reference",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "JWakt",
+                      "name": "col3",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 16,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Nq7Y2",
+                          "name": "col3title",
+                          "fill": "#FFFFFF",
+                          "content": "Company",
+                          "fontFamily": "Plus Jakarta Sans",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "F9CY2",
+                          "name": "col3l1",
+                          "fill": "$bg-subtle",
+                          "content": "About",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Upa9p",
+                          "name": "col3l2",
+                          "fill": "$bg-subtle",
+                          "content": "Careers",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "ec6NF",
+                          "name": "col3l3",
+                          "fill": "$bg-subtle",
+                          "content": "Contact",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "g7OFir",
+                          "name": "col3l4",
+                          "fill": "$bg-subtle",
+                          "content": "Partners",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Kvurp",
+                      "name": "col4",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 16,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "CwYTw",
+                          "name": "col4title",
+                          "fill": "#FFFFFF",
+                          "content": "Legal",
+                          "fontFamily": "Plus Jakarta Sans",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "k7fKT",
+                          "name": "col4l1",
+                          "fill": "$bg-subtle",
+                          "content": "Privacy policy",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "iULaU",
+                          "name": "col4l2",
+                          "fill": "$bg-subtle",
+                          "content": "Terms of service",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "s4xOWZ",
+                          "name": "col4l3",
+                          "fill": "$bg-subtle",
+                          "content": "Cookie policy",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "tlkHT",
+                          "name": "col4l4",
+                          "fill": "$bg-subtle",
+                          "content": "Security",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "u1kg5",
+              "name": "footerDivider",
+              "fill": "#ffffff1a",
+              "width": "fill_container",
+              "height": 1
+            },
+            {
+              "type": "frame",
+              "id": "Bci7O",
+              "name": "footerBottom",
+              "width": "fill_container",
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "gGyZG",
+                  "name": "footerCopy",
+                  "fill": "$bg-subtle",
+                  "content": "© 2026 Admiral Systems. All rights reserved.",
+                  "fontFamily": "IBM Plex Sans",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "jAQXg",
+                  "name": "footerSocials",
+                  "gap": 20,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "x3nTXD",
+                      "name": "socialTw",
+                      "fill": "$bg-subtle",
+                      "content": "Twitter",
+                      "fontFamily": "IBM Plex Sans",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "c5T5m2",
+                      "name": "socialLi",
+                      "fill": "$bg-subtle",
+                      "content": "LinkedIn",
+                      "fontFamily": "IBM Plex Sans",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "SN4ON",
+                      "name": "socialGh",
+                      "fill": "$bg-subtle",
+                      "content": "GitHub",
+                      "fontFamily": "IBM Plex Sans",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "aPrj2",
+      "x": 1540,
+      "y": 0,
+      "name": "Button/Primary",
+      "reusable": true,
+      "fill": {
+        "type": "gradient",
+        "gradientType": "linear",
+        "enabled": true,
+        "rotation": 180,
+        "size": {
+          "height": 1
+        },
+        "colors": [
+          {
+            "color": "#3360FF",
+            "position": 0
+          },
+          {
+            "color": "#0A00CC",
+            "position": 1
+          }
+        ]
+      },
+      "cornerRadius": 10,
+      "effect": {
+        "type": "shadow",
+        "shadowType": "outer",
+        "color": "#0038ff26",
+        "offset": {
+          "x": 0,
+          "y": 4
+        },
+        "blur": 12
+      },
+      "padding": [
+        12,
+        24
+      ],
+      "justifyContent": "center",
+      "alignItems": "center",
+      "children": [
+        {
+          "type": "text",
+          "id": "wXHYL",
+          "name": "label",
+          "fill": "#FFFFFF",
+          "content": "Get started",
+          "fontFamily": "Plus Jakarta Sans",
+          "fontSize": 16,
+          "fontWeight": "600"
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "B0tdzx",
+      "x": 1540,
+      "y": 80,
+      "name": "Button/Secondary",
+      "reusable": true,
+      "fill": "#FFFFFF",
+      "cornerRadius": 10,
+      "stroke": {
+        "thickness": 1,
+        "fill": "$border-default"
+      },
+      "padding": [
+        12,
+        24
+      ],
+      "justifyContent": "center",
+      "alignItems": "center",
+      "children": [
+        {
+          "type": "text",
+          "id": "DMmXQ",
+          "name": "label",
+          "fill": "$fg-strong",
+          "content": "Learn more",
+          "fontFamily": "IBM Plex Sans",
+          "fontSize": 16,
+          "fontWeight": "500"
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "hk9Pg",
+      "x": 1540,
+      "y": 150,
+      "name": "Button/Ghost",
+      "reusable": true,
+      "cornerRadius": 8,
+      "padding": [
+        8,
+        16
+      ],
+      "justifyContent": "center",
+      "alignItems": "center",
+      "children": [
+        {
+          "type": "text",
+          "id": "DzDxG",
+          "name": "label",
+          "fill": "$fg-default",
+          "content": "Link",
+          "fontFamily": "IBM Plex Sans",
+          "fontSize": 16,
+          "fontWeight": "500"
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "A4wkp",
+      "x": 1540,
+      "y": 220,
+      "name": "Feature Card",
+      "reusable": true,
+      "width": 280,
+      "fill": "#FFFFFF",
+      "cornerRadius": 12,
+      "stroke": {
+        "thickness": 1,
+        "fill": "$border-subtle"
+      },
+      "effect": {
+        "type": "shadow",
+        "shadowType": "outer",
+        "color": "#0000000d",
+        "offset": {
+          "x": 0,
+          "y": 1
+        },
+        "blur": 2
+      },
+      "layout": "vertical",
+      "gap": 16,
+      "padding": 24,
+      "children": [
+        {
+          "type": "frame",
+          "id": "z84QRJ",
+          "name": "icon",
+          "width": 48,
+          "height": 48,
+          "fill": "$primary-50",
+          "cornerRadius": 10,
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "icon_font",
+              "id": "rWrNG",
+              "name": "glyph",
+              "width": 24,
+              "height": 24,
+              "iconFontName": "bar_chart",
+              "iconFontFamily": "Material Symbols Rounded",
+              "fill": "$admiral-blue"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "Z2ycU",
+          "name": "title",
+          "fill": "$fg-strong",
+          "content": "Campaign Analytics",
+          "fontFamily": "Plus Jakarta Sans",
+          "fontSize": 18,
+          "fontWeight": "600"
+        },
+        {
+          "type": "text",
+          "id": "Tm983",
+          "name": "description",
+          "fill": "$fg-muted",
+          "textGrowth": "fixed-width",
+          "width": "fill_container",
+          "content": "Track performance across every channel in real time with actionable dashboards.",
+          "lineHeight": 1.55,
+          "fontFamily": "IBM Plex Sans",
+          "fontSize": 15,
+          "fontWeight": "normal"
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "admiral-blue": {
+      "type": "color",
+      "value": "#3360FF"
+    },
+    "admiral-blue-deep": {
+      "type": "color",
+      "value": "#0A00CC"
+    },
+    "admiral-electric": {
+      "type": "color",
+      "value": "#0038FF"
+    },
+    "admiral-indigo": {
+      "type": "color",
+      "value": "#0D00FF"
+    },
+    "admiral-navy": {
+      "type": "color",
+      "value": "#142853"
+    },
+    "admiral-navy-black": {
+      "type": "color",
+      "value": "#030033"
+    },
+    "bg-app": {
+      "type": "color",
+      "value": "#F4F4F4"
+    },
+    "bg-canvas": {
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    "bg-subtle": {
+      "type": "color",
+      "value": "#F1F0EE"
+    },
+    "border-default": {
+      "type": "color",
+      "value": "#D8DADF"
+    },
+    "border-subtle": {
+      "type": "color",
+      "value": "#0000001A"
+    },
+    "error-500": {
+      "type": "color",
+      "value": "#F04438"
+    },
+    "fg-default": {
+      "type": "color",
+      "value": "#344054"
+    },
+    "fg-muted": {
+      "type": "color",
+      "value": "#475467"
+    },
+    "fg-on-dark": {
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    "fg-on-dark-muted": {
+      "type": "color",
+      "value": "#F1F2F4"
+    },
+    "fg-strong": {
+      "type": "color",
+      "value": "#161616"
+    },
+    "neutral-100": {
+      "type": "color",
+      "value": "#F4F4F4"
+    },
+    "neutral-200": {
+      "type": "color",
+      "value": "#E8EAED"
+    },
+    "neutral-300": {
+      "type": "color",
+      "value": "#D8DADF"
+    },
+    "neutral-500": {
+      "type": "color",
+      "value": "#98A2B3"
+    },
+    "neutral-600": {
+      "type": "color",
+      "value": "#475467"
+    },
+    "neutral-700": {
+      "type": "color",
+      "value": "#344054"
+    },
+    "neutral-800": {
+      "type": "color",
+      "value": "#292932"
+    },
+    "neutral-900": {
+      "type": "color",
+      "value": "#0E0F11"
+    },
+    "primary-100": {
+      "type": "color",
+      "value": "#D6E3FF"
+    },
+    "primary-50": {
+      "type": "color",
+      "value": "#EFF4FF"
+    },
+    "primary-500": {
+      "type": "color",
+      "value": "#3360FF"
+    },
+    "primary-600": {
+      "type": "color",
+      "value": "#0038FF"
+    },
+    "primary-700": {
+      "type": "color",
+      "value": "#004EEB"
+    },
+    "primary-900": {
+      "type": "color",
+      "value": "#050066"
+    },
+    "success-500": {
+      "type": "color",
+      "value": "#12B76A"
+    },
+    "warning-500": {
+      "type": "color",
+      "value": "#FEC84B"
+    }
+  }
+}
